@@ -18,7 +18,7 @@
   const submit = document.getElementById('support-submit');
   const status = document.getElementById('support-status');
   const summaryName = document.querySelector('.entwurf-bestellung-name');
-  const summaryTerm = document.querySelector('.entwurf-bestellung-preis');
+  const summaryPrice = document.querySelector('.entwurf-bestellung-preis');
   const choices = Array.from(document.querySelectorAll('.entwurf-angebote [data-paket]'));
   const radios = Array.from(form.querySelectorAll('input[name="foerderer-paket"]'));
   let busy = false;
@@ -41,9 +41,11 @@
   }
 
   function updateOrder() {
-    const { key, offer, term } = getOrder();
+    const { key, offer, paymentType, term } = getOrder();
+    const price = radios.find(radio => radio.checked)?.labels[0]?.querySelector('.entwurf-form-preis')?.textContent.trim();
+    const suffix = paymentType === 'subscription' ? ' / Monat' : ' einmalig';
     summaryName.textContent = offer?.name ?? '';
-    summaryTerm.textContent = term ?? '';
+    summaryPrice.textContent = price && term ? price + suffix : '';
     choices.forEach(button => {
       const selected = button.dataset.paket === key;
       button.setAttribute('aria-pressed', String(selected));

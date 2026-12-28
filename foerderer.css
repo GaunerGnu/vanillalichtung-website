@@ -1,0 +1,301 @@
+.entwurf-nur-leser {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.support-hero-content h1 span { color: var(--lime); }
+
+.entwurf-gruen { --entwurf-akzent: #426322; --entwurf-hell: var(--lime); --entwurf-flaeche: #e2e8d2; }
+.entwurf-orange { --entwurf-akzent: #8a4c10; --entwurf-hell: var(--amber); --entwurf-flaeche: #eedcc3; }
+.entwurf-pakete {
+  --entwurf-linie: #10141028;
+  --entwurf-text: #475047;
+  display: grid;
+  grid-template-columns: minmax(0, 1.36fr) minmax(330px, .75fr);
+  column-gap: clamp(24px, 5vw, 78px);
+  row-gap: 30px;
+  padding-block: clamp(34px, 5vw, 76px);
+}
+.entwurf-pakete .entwurf-plus { color: var(--entwurf-akzent); }
+.entwurf-hero-preise .entwurf-plus { color: var(--entwurf-hell); }
+.entwurf-vergleich { min-width: 0; }
+.entwurf-vergleich-kopf { margin-bottom: clamp(12px, 2.3vw, 28px); }
+.entwurf-vergleich-kopf h2, .entwurf-checkout h2 {
+  margin: 0;
+  font-family: var(--headline);
+  font-size: clamp(1.53rem, 3.2vw, 3rem);
+  letter-spacing: -.045em;
+  line-height: 1.08;
+  text-transform: uppercase;
+}
+.entwurf-preis { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 8px; }
+.entwurf-preis strong {
+  font-family: var(--display);
+  font-size: clamp(1.65rem, 4.2vw, 3.5rem);
+  font-weight: 880;
+  letter-spacing: -.064em;
+  line-height: 1;
+  white-space: nowrap;
+}
+.entwurf-preis small, .entwurf-basis-hinweis, .entwurf-paket-hinweis {
+  color: var(--entwurf-text);
+  font-size: .79rem;
+  line-height: 1.45;
+}
+.entwurf-paket-hinweis { margin: 15px 0 0; }
+.entwurf-paket-button {
+  display: inline-flex;
+  width: fit-content;
+  min-height: 37px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  padding: 4px 8px;
+  border: 1px solid #10141035;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  font-size: .8rem;
+  font-weight: 780;
+}
+.entwurf-paket-button:hover, .entwurf-paket-button[aria-pressed="true"] { background: var(--entwurf-flaeche); border-color: var(--entwurf-akzent); }
+.entwurf-funktionen { display: grid; gap: 5px; margin: 0; padding: 0; list-style: none; }
+.entwurf-funktionen li { display: flex; gap: 7px; color: #313a31; font-size: .88rem; line-height: 1.45; overflow-wrap: anywhere; }
+.entwurf-funktionen li::before {
+  content: "⁺";
+  flex: 0 0 9px;
+  color: var(--entwurf-akzent, #44652c);
+  font-size: .95rem;
+  font-weight: 850;
+  line-height: 1.5;
+}
+
+.entwurf-angebote h3 {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--headline);
+  font-size: clamp(1rem, 1.9vw, 1.5rem);
+  line-height: 1.15;
+}
+
+.entwurf-checkout { position: relative; scroll-margin-top: 83px; padding-top: 15px; }
+.entwurf-checkout h2 { font-size: clamp(1.34rem, 2.35vw, 2.15rem); }
+.entwurf-checkout form { display: grid; margin-top: 16px; }
+.entwurf-checkout fieldset { min-width: 0; padding: 0; border: 0; }
+.entwurf-checkout legend { padding: 0; margin: 0 0 5px; font-size: .73rem; font-weight: 800; }
+.entwurf-form-pakete { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin: 0 0 11px; }
+.entwurf-checkout .entwurf-form-option, .entwurf-checkout .support-payment-option {
+  display: flex;
+  min-height: 45px;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 0;
+  padding: 6px 8px;
+  border: 1px solid var(--entwurf-linie);
+  border-radius: 4px;
+  color: var(--ink);
+  cursor: pointer;
+  font-size: .75rem;
+  line-height: 1.35;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.entwurf-form-option:has(input:checked) { border-color: var(--entwurf-akzent); background: var(--entwurf-flaeche); }
+.entwurf-form-option input { margin: 1px 0 0; accent-color: var(--entwurf-akzent); }
+.entwurf-form-option small { display: block; margin-top: 2px; color: var(--entwurf-text); font-size: .7rem; }
+.entwurf-checkout .support-input-row { grid-template-columns: minmax(0, 1fr); margin: 0 0 10px; }
+.entwurf-checkout .support-input-row input { height: 43px; border: 1px solid #adb3a8; border-radius: 4px; }
+.entwurf-checkout .support-payment-choice { gap: 5px; margin: 0 0 11px; }
+.entwurf-checkout .support-payment-option:has(input:checked) { border-color: #698447; background: #e1e9d2; }
+.entwurf-checkout .support-payment-option input { margin: 1px 0 0; accent-color: #526e30; }
+.entwurf-checkout .support-payment-option small { opacity: 1; color: var(--entwurf-text); font-size: .68rem; }
+.entwurf-bestellung {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin-bottom: 6px;
+  color: var(--ink);
+  font-size: .77rem;
+  font-weight: 800;
+}
+.entwurf-checkout .support-checkout-button { min-height: 42px; margin: 0; border-radius: 4px; font-size: .84rem; }
+.entwurf-checkout .support-status { min-height: 0; margin-top: 9px; }
+.entwurf-checkout .support-status:empty { margin: 0; }
+.entwurf-checkout .support-trust { margin-top: 16px; }
+.entwurf-checkout .support-trust > div { padding: 9px 10px; }
+.entwurf-checkout .support-manage, .entwurf-checkout .support-legal-note { margin-top: 10px; }
+
+:is([data-entwurf-runde="1"], [data-entwurf-runde="2"]) .support-hero-content h1 { font-size: clamp(3.2rem, 8.3vw, 7.1rem); }
+:is([data-entwurf-runde="1"], [data-entwurf-runde="2"]) .support-hero-content p { max-width: 630px; margin-top: 14px; }
+
+[data-entwurf="schnitt"] :is(.support-hero,.support-hero-content) { min-height: 303px; }
+[data-entwurf="schnitt"] .support-hero-media { inset-inline-start: 49%; border-inline-start: 1px solid #ffffff26; }
+[data-entwurf="schnitt"] .support-hero-media img { object-position: 70% 62%; }
+[data-entwurf="schnitt"] .support-hero-overlay { inset-inline-start: 49%; background: linear-gradient(90deg, #090d0a 0%, #090d0a00 54%); }
+[data-entwurf="schnitt"] .support-hero-content { padding: 31px 0 21px; }
+[data-entwurf="schnitt"] .support-hero-content h1 { font-size: clamp(3rem, 6.4vw, 5.4rem); }
+[data-entwurf="schnitt"] .support-hero-content p { max-width: min(600px, 49%); }
+
+/* Feinschliff von F1. Die Preise und Listen teilen dieselbe helle Fläche. */
+[data-entwurf-ruhige-finanzierung] .entwurf-pakete { padding-block-start: clamp(23px, 4vw, 58px); }
+.entwurf-kauf-fuss[hidden] { display: none; }
+.entwurf-kauf-fuss {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, 1.36fr) minmax(0, .75fr);
+  gap: 5px clamp(20px, 5vw, 78px);
+  align-items: start;
+  padding-top: 15px;
+  border-top: 1px solid var(--entwurf-linie);
+}
+.entwurf-kauf-fuss .support-trust {
+  grid-row: span 2;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  background: transparent;
+}
+.entwurf-kauf-fuss .support-trust > div { padding: 0; gap: 6px; background: transparent; }
+.entwurf-kauf-fuss .support-manage, .entwurf-kauf-fuss .support-legal-note { margin: 0; }
+
+.entwurf-ruhige-zeilen, .entwurf-vergleichsspalten { border-bottom: 1px solid var(--entwurf-linie); }
+.entwurf-ruhige-zeile {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.45fr);
+  align-items: start;
+  gap: 8px clamp(13px, 4vw, 54px);
+  padding: clamp(12px, 2.6vw, 26px) 0;
+  border-top: 1px solid var(--entwurf-linie);
+}
+.entwurf-ruhige-zeile header {
+  display: grid;
+  justify-items: start;
+  gap: 7px;
+  min-width: 0;
+  padding-inline-start: clamp(9px, 2vw, 18px);
+  border-inline-start: 2px solid var(--entwurf-akzent);
+}
+.entwurf-ruhige-zeile .entwurf-preis strong { font-size: clamp(1.7rem, 3.9vw, 3.05rem); }
+.entwurf-ruhige-details { min-width: 0; align-self: center; }
+.entwurf-ruhige-details .entwurf-basis-hinweis { margin: 0 0 6px; }
+.entwurf-nametag {
+  display: inline-flex;
+  align-items: baseline;
+  margin: 0 0 8px;
+  padding: 2px 6px;
+  background: #252b24;
+  color: #fffaf0;
+  font: .78rem/1.5 ui-monospace, Consolas, monospace;
+}
+.entwurf-nametag .entwurf-plus { color: var(--entwurf-hell); }
+
+.entwurf-vergleichsspalten { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.entwurf-vergleichsspalte {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(12px, 2vw, 23px) clamp(9px, 2vw, 23px);
+  border-top: 2px solid var(--entwurf-akzent);
+  background: #f3efe3;
+}
+.entwurf-vergleichsspalte + .entwurf-vergleichsspalte { border-inline-start: 1px solid var(--entwurf-linie); }
+.entwurf-vergleichsspalte header { display: grid; gap: 9px; }
+.entwurf-spalten-details { flex: 1; margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--entwurf-linie); }
+.entwurf-spalten-details .entwurf-basis-hinweis { margin-top: 0; }
+.entwurf-spalten-aktion { padding-top: 14px; }
+[data-entwurf-ruhige-finanzierung] .entwurf-gruen {
+  --entwurf-seide: linear-gradient(180deg, #9fbf61 0%, #64853e 43%, #426322 100%);
+}
+[data-entwurf-ruhige-finanzierung] .entwurf-orange {
+  --entwurf-akzent: #c66d13;
+  --entwurf-hell: #e68a26;
+  --entwurf-flaeche: var(--paper);
+  --entwurf-seide: linear-gradient(180deg, #ed9c47 0%, #d57a22 43%, #b65c10 100%);
+}
+[data-entwurf-ruhige-finanzierung] .entwurf-ruhige-zeile.entwurf-orange header,
+[data-entwurf-ruhige-finanzierung] .entwurf-rangzeile.entwurf-orange { border-inline-start-width: 3px; }
+[data-entwurf-ruhige-finanzierung] .entwurf-orange-label { color: var(--entwurf-akzent); }
+[data-entwurf-ruhige-finanzierung] .entwurf-plus {
+  background-image: var(--entwurf-seide);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+[data-entwurf-ruhige-finanzierung] .entwurf-checkout .entwurf-form-option:has(input:checked) {
+  background-image: var(--entwurf-seide);
+  background-repeat: no-repeat;
+  background-size: 3px 100%;
+}
+
+@media (forced-colors: active) {
+  [data-entwurf-ruhige-finanzierung] .entwurf-plus {
+    background: none;
+    -webkit-text-fill-color: currentColor;
+  }
+}
+
+.entwurf-preis .entwurf-preis-bei-tebex {
+  font-size: 1.15rem;
+  white-space: normal;
+  letter-spacing: -.025em;
+}
+@media (max-width: 1040px) {
+  .entwurf-pakete { grid-template-columns: minmax(0, 1fr); }
+  .entwurf-checkout { margin-top: 0; }
+}
+@media (max-width: 780px) {
+  .support-hero :is(.support-hero-media,.support-hero-overlay) { inset-inline-start: 0; }
+  [data-entwurf="schnitt"] .support-hero-overlay { background: linear-gradient(90deg, #090d0ae7, #090d0a80); }
+  [data-entwurf="schnitt"] .support-hero-content p { max-width: 460px; }
+}
+@media (max-width: 620px) {
+  [data-entwurf-ruhige-finanzierung] .entwurf-pakete { padding-block-start: 24px; }
+  [data-entwurf="schnitt"] .support-hero, [data-entwurf="schnitt"] .support-hero-content { min-height: 240px; }
+  [data-entwurf="schnitt"] .support-hero-content { padding-block: 30px 24px; }
+  [data-entwurf-runde="2"] .support-hero-content h1 { font-size: clamp(2.35rem, 12vw, 4.25rem); }
+  [data-entwurf="schnitt"] .support-hero-content p { max-width: 45ch; margin-top: 10px; font-size: .94rem; }
+  .entwurf-funktionen li { font-size: .8rem; }
+  .entwurf-paket-button { gap: 3px; padding-inline: 5px; font-size: .71rem; }
+  .entwurf-kauf-fuss { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .entwurf-kauf-fuss .support-trust { grid-row: auto; }
+  .entwurf-kauf-fuss .support-trust > div { grid-template-columns: 26px minmax(0, 1fr); }
+}
+
+/* Finanzierung und Zahlungshinweise folgen auf Paketwahl und Checkout. */
+[data-entwurf-getrennte-hinweise] .entwurf-pakete { padding-block-end: clamp(24px, 3.8vw, 52px); }
+.entwurf-infos[hidden], .support-trust[hidden] { display: none; }
+.entwurf-infos {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
+  gap: clamp(18px, 6vw, 85px);
+  padding-block: clamp(25px, 3.7vw, 52px) clamp(30px, 4.7vw, 70px);
+  border-top: 1px solid var(--line-light);
+  background: #e7e2d6;
+  color: var(--ink);
+}
+.entwurf-infos h2 {
+  margin: 0 0 8px;
+  font-family: var(--headline);
+  font-size: clamp(1.05rem, 2vw, 1.55rem);
+  line-height: 1.2;
+  letter-spacing: -.025em;
+}
+.entwurf-infos p {
+  max-width: 46ch;
+  margin: 0;
+  color: #475047;
+  font-size: .88rem;
+  line-height: 1.6;
+}
+.entwurf-infos strong { color: var(--ink); }
+.entwurf-infos .support-manage { margin: 11px 0 0; font-size: .81rem; }
+.entwurf-infos .support-legal-note { margin: 8px 0 0; color: #555f54; font-size: .75rem; }
+@media (max-width: 710px) {
+  .entwurf-infos { grid-template-columns: 1fr; }
+}

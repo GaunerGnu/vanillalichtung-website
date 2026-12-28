@@ -87,9 +87,16 @@ main section[id] { scroll-margin-top: 68px; }
 .hero-scroll i::after { display: block; width: 1px; height: 18px; content: ""; background: var(--lime); animation: scroll-line 2s infinite; }
 
 .signal-strip { overflow: hidden; border-block: 1px solid rgba(211, 238, 115, .24); background: #111912; }
-.signal-track { display: flex; align-items: center; width: max-content; height: 54px; animation: ticker 32s linear infinite; }
-.signal-track span { padding: 0 26px; color: rgba(255, 255, 255, .66); font-size: 10px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
-.signal-track i { width: 5px; height: 5px; border-radius: 50%; background: var(--lime); }
+.signal-track { display: flex; align-items: center; width: max-content; min-height: 54px; animation: ticker 64s linear infinite; }
+.signal-group { display: flex; flex: none; min-width: 100vw; margin: 0; padding: 0; list-style: none; }
+.signal-group li {
+  position: relative; flex: 1 0 auto; padding: 0 31px 0 26px; text-align: center;
+  color: rgba(255, 255, 255, .66); font-size: 10px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase;
+}
+.signal-group li::after {
+  position: absolute; top: 50%; right: 0; transform: translateY(-50%);
+  width: 5px; height: 5px; border-radius: 50%; background: var(--lime); content: "";
+}
 
 .section { position: relative; padding: 150px max(32px, calc((100vw - 1380px) / 2)); }
 .section-index { position: absolute; top: 56px; left: max(32px, calc((100vw - 1380px) / 2)); color: rgba(16, 20, 16, .45); font-size: 9px; font-weight: 850; letter-spacing: .17em; }
@@ -448,6 +455,9 @@ main section[id] { scroll-margin-top: 68px; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .js .reveal { transform: none; opacity: 1; }
+  .signal-track { width: auto; animation: none; }
+  .signal-group { flex: 1; min-width: 0; flex-wrap: wrap; row-gap: 8px; padding-block: 10px; }
+  .signal-group[aria-hidden="true"] { display: none; }
 }
 
 
